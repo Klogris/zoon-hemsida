@@ -1,6 +1,13 @@
 # Zoon Inredningar – hemsida
 
-Statisk hemsida utan byggsteg. Öppna `index.html` i en webbläsare, eller ladda upp hela mappen till valfritt webbhotell.
+Statisk hemsida. Kräver Node.js för utveckling.
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` skapar mappen `dist/`, som laddas upp till webbhotellet.
 
 - `index.html` – allt innehåll (texter, öppettider, kontakt, illustrationer)
 - `style.css` – färger och layout
